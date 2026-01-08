@@ -1,0 +1,98 @@
+body {
+  background-image: linear-gradient(to bottom, rgb(19, 239, 255), rgb(219, 12, 126));
+  background-attachment: fixed;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: #faac03;
+  border: 1px solid #5d098d;
+}
+
+li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+li {
+  text-align: center;
+  border-bottom: 1px solid #555555;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+li a.active {
+  background-color: #000000;
+  color: rgb(255, 0, 255);
+}
+
+li a:hover:not(.active) {
+  background-color: #0bec4f;
+  color: rgb(226, 8, 161);
+}
+
+.button1:hover {background-color: #04AA6D;color: white;}
+.button2:hover {background-color: #008CBA;color: white;}
+.button3:hover {background-color: #f44336;color: white;}
+.button4:hover {background-color: #e7e7e7;color: black}
+.button5:hover {background-color: #555555;color: white;}
+
+.button {
+  background-color: white;
+  border: none;
+  color: black;
+  padding: 16px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  transition-duration: 0.4s;
+  cursor: pointer;
+}
+
+.button1:hover {
+  background-color: #04AA6D;
+  color: white;
+}
+
+.button2:hover {
+  background-color: #008CBA;
+  color: white;
+}
+
+.button3:hover {
+  background-color: #f44336;
+  color: white;
+}
+
+.button4:hover {background-color: #e7e7e7;}
+
+.button5:hover {
+  background-color: #555555;
+  color: white;
+}
+
+.freckle-face-regular {
+  font-family: "Freckle Face", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+   font-family: "Freckle Face", sans-serif;
+   color: #5d098d;
+}
+
+p{
+   font-family: "Combo", sans-serif;
+   color: #0011ff;
+   font-size: 20px;
+}
